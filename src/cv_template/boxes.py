@@ -8,7 +8,7 @@ def box_area(box: Box) -> float:
     if x2 < x1 or y2 < y1:
         raise ValueError(f"invalid box {box}: need x1 <= x2 and y1 <= y2")
 
-    return (box[2] - box[0]) * (box[3] - box[1])
+    return (x2 - x1) * (y2 - y1)
 
 
 def iou(a: Box, b: Box) -> float:
