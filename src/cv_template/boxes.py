@@ -3,7 +3,7 @@
 Box = tuple[float, float, float, float]
 
 
-def box_area(box: Box) -> str:
+def box_area(box: Box) -> float:
     x1, y1, x2, y2 = box
     if x2 < x1 or y2 < y1:
         raise ValueError(f"invalid box {box}: need x1 <= x2 and y1 <= y2")
