@@ -1,7 +1,7 @@
 [project]
 name = "cv-template"
 version = "0.1.0"
-description = "Add your description here"
+description = "Starter template for computer vision projects: typed Python package, tests, Docker and CI"
 readme = "README.md"
 authors = [
     { name = "Imran Momin", email = "imranbsh13@gmail.com" }
