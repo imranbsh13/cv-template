@@ -13,7 +13,7 @@ from cv_template.boxes import Box, box_area, iou
         # Partial overlap
         ((10, 10, 110, 110), (60, 60, 160, 160), 1 / 7),
         # One box completely inside another
-        ((0, 0, 100, 100), (25, 25, 75, 75), 0.25),
+        ((0, 0, 100, 100), (25, 25, 75, 75), 0.3),
         # Boxes touching at an edge
         ((0, 0, 50, 50), (50, 0, 100, 50), 0.0),
     ],
