@@ -1,7 +1,5 @@
 """Bounding-box utilities. A box is (x1, y1, x2, y2) with x1 <= x2 and y1 <= y2."""
 
-import os
-
 Box = tuple[float, float, float, float]
 
 
